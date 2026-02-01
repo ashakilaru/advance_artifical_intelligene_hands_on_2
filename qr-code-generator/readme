@@ -1,0 +1,46 @@
+Project Description
+This project is a Python-based QR Code Generator. The application takes a URL as input from the user and generates a QR code image (qrcode_output.png). The QR code can be scanned using any QR scanner to open the encoded URL.
+Technologies Used
+Python 3.x
+qrcode library
+Pillow library
+Visual Studio Code
+GitHub
+macOS with Anaconda Python distribution
+Project Structure
+qr-code-generator/
+│
+├── qr_generator.py
+├── requirements.txt
+├── qrcode_output.png
+├── README.md
+└── .gitignore
+Installation Instructions
+Step 1: Install Python
+Download and install Python from:
+https://www.python.org
+Verify installation:
+python --version
+Step 2: Open Project in Visual Studio Code
+Open Visual Studio Code
+Click File → Open Folder
+Select the qr-code-generator folder
+Step 3: Install Required Libraries
+Because this project was developed using Anaconda, some dependency conflicts were encountered. The following steps were used to resolve them.
+Install required libraries:
+pip install qrcode pillow
+Fix NumPy compatibility:
+pip install numpy==1.23.5
+Reinstall qrcode to ensure compatibility:
+pip install --force-reinstall qrcode
+Running the Application
+Run the program using:
+python qr_generator.py
+Enter a URL when prompted:
+Enter the URL to generate QR code:
+https://www.github.com
+Output
+The program generates a QR code image named:
+qrcode_output.png
+The image is saved in the project directory
+The QR code can be scanned using any QR scanner
